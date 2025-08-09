@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CRUD Estudiantes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>CRUD Estudiantes</h1>
+
+        <form id="form-estudiante" onsubmit="event.preventDefault(); guardarEstudiante();">
+            <input type="hidden" id="id">
+            <input type="text" id="nombre" placeholder="Nombre" required>
+            <input type="text" id="apellidos" placeholder="Apellidos" required>
+            <input type="number" id="edad" placeholder="Edad" required>
+            <input type="text" id="carrera" placeholder="Carrera" required>
+            <input type="text" id="carnet" placeholder="Carnet" required>
+            <input type="text" id="universidad" placeholder="Universidad" required>
+            <button type="submit" class="btn primary">Agregar / Modificar</button>
+        </form>
+
+        <div class="table-container">
+            <table id="tabla-estudiantes">
+                <thead>
+                    <tr>
+                        <th>ID</th><th>Nombre</th><th>Apellidos</th><th>Edad</th>
+                        <th>Carrera</th><th>Carnet</th><th>Universidad</th><th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
